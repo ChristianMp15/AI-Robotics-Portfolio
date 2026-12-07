@@ -1,0 +1,5 @@
+# Python packages used by the gesture-recognition code.
+# Install Picamera2 and Raspberry Pi hardware packages through Raspberry Pi OS
+# where appropriate; see setup/python_environment.md.
+opencv-python
+mediapipe
